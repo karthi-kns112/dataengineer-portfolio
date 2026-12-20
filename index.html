@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name – Data Engineer</title>
+  <meta name="description" content="Data engineer building reliable batch and streaming pipelines, warehouses and analytics platforms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#top">Your Name</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>I build data pipelines that run quietly and stay correct.</h1>
+      <p class="lede">I'm Your Name, a data engineer with X years of experience moving data from messy sources into warehouses people trust. Select a stage to see how I work at each step.</p>
+
+      <div class="pipeline" role="tablist" aria-label="Data pipeline stages" id="pipeline"></div>
+      <div class="stage-panel" id="stagePanel" role="tabpanel" aria-live="polite"></div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <div class="metric"><strong>4 TB/day</strong><span>processed</span></div>
+        <div>
+          <h3>Real-time clickstream platform</h3>
+          <p>Kafka and Spark Structured Streaming pipeline that feeds product dashboards in under 30 seconds, with schema validation and dead-letter handling.</p>
+          <p class="stack">Kafka, Spark, Delta Lake, Airflow, AWS</p>
+          <p class="links"><a href="https://github.com/your-username/project-one">Source code</a></p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="metric"><strong>-60%</strong><span>warehouse cost</span></div>
+        <div>
+          <h3>Warehouse migration to Snowflake</h3>
+          <p>Moved 300+ legacy ETL jobs to dbt models with automated tests, cutting nightly run time from 6 hours to 90 minutes.</p>
+          <p class="stack">Snowflake, dbt, Python, GitHub Actions</p>
+          <p class="links"><a href="https://github.com/your-username/project-two">Source code</a></p>
+        </div>
+      </article>
+      <article class="project">
+        <div class="metric"><strong>99.9%</strong><span>on-time loads</span></div>
+        <div>
+          <h3>Data quality and observability framework</h3>
+          <p>Reusable checks for freshness, volume and schema drift that alert owners in Slack before downstream reports break.</p>
+          <p class="stack">Python, Great Expectations, Airflow, Grafana</p>
+          <p class="links"><a href="https://github.com/your-username/project-three">Source code</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Senior Data Engineer, Company Name</h3>
+          <p class="when">2023 to present</p>
+          <p>Own the ingestion layer for 40+ sources. Led the move from cron scripts to orchestrated, tested pipelines.</p>
+        </li>
+        <li>
+          <h3>Data Engineer, Company Name</h3>
+          <p class="when">2021 to 2023</p>
+          <p>Built batch ETL in Spark and SQL, and modelled the analytics warehouse used by finance and product teams.</p>
+        </li>
+        <li>
+          <h3>B.E. Computer Science, University Name</h3>
+          <p class="when">2017 to 2021</p>
+          <p>Focus on databases and distributed systems.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, SQL, Scala, Bash</dd></div>
+        <div><dt>Processing</dt><dd>Apache Spark, Kafka, Flink, dbt, Pandas</dd></div>
+        <div><dt>Orchestration</dt><dd>Airflow, Dagster, Prefect</dd></div>
+        <div><dt>Storage</dt><dd>Snowflake, BigQuery, Redshift, Delta Lake, PostgreSQL</dd></div>
+        <div><dt>Cloud and ops</dt><dd>AWS, GCP, Docker, Terraform, GitHub Actions</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to data engineering roles and consulting. The fastest way to reach me is email.</p>
+      <p class="contact-links">
+        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="https://github.com/your-username">GitHub</a>
+        <a href="https://www.linkedin.com/in/your-username">LinkedIn</a>
+        <a href="resume.pdf">Download résumé</a>
+      </p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Your Name</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
